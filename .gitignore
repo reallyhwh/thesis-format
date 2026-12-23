@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/output/
+/build/
+~$*
+.env
+.env.*
+*.doc
+*.docx
+*.pdf
+!/assets/毕业设计论文格式模版.docx
+!/assets/毕业论文封面.docx
